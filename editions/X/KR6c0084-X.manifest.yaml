@@ -19,17 +19,17 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6c0084_000-X.yaml, hash: 'sha256:f9794942c8c4edfb3528ac5d4eb3c1eafd81353bc1f6db0ebf0c880e74769f9a'}
+  - {seq: 0, filename: KR6c0084_000-X.yaml, hash: 'sha256:62b21834cf17ea25f45f4bb7bdf5aa15bb7bb429f69658c651a71c9ff113208c'}
   - {seq: 1, filename: KR6c0084_001-X.yaml, hash: 'sha256:fbf2b8e6d5b16e51f1ed2d93f9ecc904e5921105299e0a5ef9466391c547bf08'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6c0084_000-X.markers.yaml, hash: 'sha256:2cf5b1f701aaed16476156cbe6c02aa44e6572146ad2f7bf1c31921f51382376'}
+  - {seq: 0, role: markers, filename: assets/KR6c0084_000-X.markers.yaml, hash: 'sha256:41fd4f78f3e70210dcec83a85273addaee2279c8b97950216d14b90bd652a539'}
   - {seq: 1, role: markers, filename: assets/KR6c0084_001-X.markers.yaml, hash: 'sha256:860faf2f53d3ef89c54bbed91d165d99424405f2d956c9fc02d94fb9ef2a0a1e'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6c0084_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 496-A 金剛直說序
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0084_X_000-mulu-2
     span:
-    - front
+    - body
     - 493
     - 493
   label: 凡例六則
@@ -95,4 +95,4 @@ table_of_contents:
   label: 隨文解釋
   type: mulu
   level: 1
-hash: sha256:cf61e166b20850480390b8339d76953df48aa1633a996aaaf7f14101b090e2f6
+hash: sha256:28403220c05ff050dd38c0500c5c24c2ce83d0209183ccb2df82ee301d48aebf

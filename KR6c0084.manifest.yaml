@@ -21,17 +21,17 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6c0084_000.yaml, hash: 'sha256:360edfb854cae38a74e096e74c1a4ad4fd30ecea33a449a8c817024aa4912c64'}
+  - {seq: 0, filename: KR6c0084_000.yaml, hash: 'sha256:7ab590e10ee9bbb5a1ad08d50f10001e7b736e11c23bb9a3e2ce659a305bef70'}
   - {seq: 1, filename: KR6c0084_001.yaml, hash: 'sha256:ea385453817542c4876fa2df4c834844bb7967e279db3695c4e66fc8077c7d65'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6c0084_000.markers.yaml, hash: 'sha256:8b000d5fb0e0c8b0cf5f0b7ad679a1945d98c2ed0df59dbae686c4ad92d3a1dd'}
+  - {seq: 0, role: markers, filename: assets/KR6c0084_000.markers.yaml, hash: 'sha256:38d0d6bdbd6ce9568c835d98807013dfa48ed777f65b1903d4520655f233927e'}
   - {seq: 1, role: markers, filename: assets/KR6c0084_001.markers.yaml, hash: 'sha256:41f4bd5a968fbab396fb43ce3ea955a280c479946f5afe97aeca5bf862000195'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6c0084_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 496-A 金剛直說序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0084_X_000-mulu-2
     span:
-    - front
+    - body
     - 493
     - 493
   label: 凡例六則
@@ -97,7 +97,7 @@ table_of_contents:
   label: 隨文解釋
   type: mulu
   level: 1
-hash: sha256:ed1530857ab852e38095c1150562392637869b3f9097c7c3dd175f2459c80cf9
+hash: sha256:c24f9a30caae29d728b915a01ae2523563d066c3533d8803fad07eb5e4adabbc
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
